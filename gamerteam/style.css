@@ -1,0 +1,241 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap');
+
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background: linear-gradient(135deg, #f8efff, #fff4f8);
+    color: #423653;
+    min-height: 100vh;
+}
+
+/* CABEÇALHO */
+.cabecalho {
+    padding: 25px 20px 45px;
+    text-align: center;
+}
+
+.voltar {
+    display: inline-block;
+    color: #7955a6;
+    text-decoration: none;
+    font-weight: 700;
+    margin-bottom: 35px;
+    transition: 0.2s;
+}
+
+.voltar:hover {
+    color: #bd6eaa;
+}
+
+.apresentacao .icone {
+    font-size: 48px;
+}
+
+.apresentacao h1 {
+    font-size: 2.2rem;
+    color: #76529e;
+    margin: 10px 0;
+}
+
+.apresentacao p {
+    color: #806f8d;
+    font-size: 1rem;
+}
+
+/* CONTEÚDO PRINCIPAL */
+.container {
+    width: 90%;
+    max-width: 850px;
+    margin: 0 auto 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* SEÇÕES */
+section {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 30px;
+    border-radius: 22px;
+    box-shadow: 0 8px 25px rgba(105, 72, 130, 0.08);
+    border: 1px solid #f0e4f7;
+}
+
+section h2 {
+    color: #76529e;
+    font-size: 1.4rem;
+    margin-bottom: 6px;
+}
+
+section > p {
+    color: #94869e;
+    margin-bottom: 22px;
+}
+
+/* FORMULÁRIO */
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+label {
+    font-weight: 700;
+    color: #5c496e;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #e4d6ed;
+    border-radius: 12px;
+    background: #fdfaff;
+    color: #423653;
+    font-family: inherit;
+    font-size: 1rem;
+    outline: none;
+}
+
+input:focus,
+select:focus {
+    border-color: #ad83ce;
+    box-shadow: 0 0 0 3px rgba(173, 131, 206, 0.15);
+}
+
+/* BOTÕES */
+button {
+    border: none;
+    border-radius: 12px;
+    padding: 13px 20px;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-principal {
+    width: 100%;
+    background: #8b65b1;
+    color: white;
+}
+
+.btn-principal:hover {
+    background: #75509b;
+    transform: translateY(-2px);
+}
+
+/* BUSCA */
+.campo-busca {
+    display: flex;
+    gap: 10px;
+}
+
+.campo-busca button {
+    background: #e9d9f5;
+    color: #69478b;
+}
+
+.campo-busca button:hover {
+    background: #dcc4ed;
+}
+
+#resultado-busca {
+    margin-top: 18px;
+}
+
+/* LISTA DE JOGADORES */
+#lista-jogadores {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 15px;
+}
+
+/* CARTÕES DOS JOGADORES */
+.jogador {
+    background: #faf5ff;
+    border: 1px solid #ebdef5;
+    border-radius: 15px;
+    padding: 18px;
+    margin-top: 12px;
+}
+
+.jogador h3 {
+    color: #76529e;
+    margin-bottom: 8px;
+}
+
+.jogador p {
+    color: #786b83;
+    margin-top: 5px;
+}
+
+/* BOTÃO EDITAR PONTUAÇÃO */
+.btn-editar {
+    margin-top: 12px;
+    background: #eadcf5;
+    color: #69478b;
+    width: 100%;
+}
+
+.btn-editar:hover {
+    background: #dcc4ed;
+    transform: translateY(-2px);
+}
+
+/* MÉDIA DA EQUIPE */
+.media {
+    background: #fff1f7;
+    border-radius: 16px;
+    padding: 20px;
+    text-align: center;
+    margin-top: 25px;
+}
+
+.media h3 {
+    color: #a45d8d;
+    font-size: 1rem;
+}
+
+#media {
+    color: #8b65b1;
+    font-size: 2rem;
+    font-weight: 800;
+    margin-top: 5px;
+}
+
+/* RODAPÉ */
+.rodape {
+    text-align: center;
+    padding: 25px 15px;
+    color: #95859f;
+    font-size: 0.9rem;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 600px) {
+    .apresentacao h1 {
+        font-size: 1.7rem;
+    }
+
+    section {
+        padding: 22px 18px;
+    }
+
+    .campo-busca {
+        flex-direction: column;
+    }
+
+    .campo-busca button {
+        width: 100%;
+    }
+}
